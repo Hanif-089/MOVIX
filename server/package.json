@@ -1,0 +1,40 @@
+{
+  "name": "movix-backend",
+  "version": "1.0.0",
+  "description": "MOVIX Backend API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "movix",
+    "movie-platform",
+    "ai-search",
+    "mongodb-vector-search"
+  ],
+  "author": "Shahadat Ali",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/inference": "^4.13.20",
+    "axios": "^1.18.1",
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^5.79.2",
+    "cloudinary": "^1.41.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.2",
+    "morgan": "^1.11.0",
+    "multer": "^2.2.0",
+    "multer-storage-cloudinary": "^4.0.0",
+    "streamifier": "^0.1.1",
+    "zod": "^4.4.3"
+  }
+}
